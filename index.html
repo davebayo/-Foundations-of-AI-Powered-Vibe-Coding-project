@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>David | Frontend Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="bg-zinc-950 text-white min-h-screen">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h1 class="text-2xl font-semibold tracking-tight">DAVID</h1>
+      <div class="flex items-center gap-8 text-sm font-medium">
+        <a href="#" class="hover:text-cyan-400 transition">Home</a>
+        <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+        <a href="#about" class="hover:text-cyan-400 transition">About</a>
+        <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+        <button id="theme-toggle" class="w-9 h-9 flex items-center justify-center rounded-full hover:bg-zinc-800 transition text-xl">
+          ☀️
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg min-h-screen flex items-center">
+    <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+      <h1 class="text-7xl md:text-8xl font-bold tracking-tighter mb-6">DAVID</h1>
+      <p class="text-4xl text-zinc-200 mb-8">Frontend Developer</p>
+      <p class="max-w-2xl mx-auto text-xl text-zinc-300">
+        Crafting beautiful, fast, and intuitive digital experiences with modern web technologies.
+      </p>
+      
+      <div class="mt-12">
+        <a href="#projects" 
+           class="inline-block bg-cyan-500 hover:bg-cyan-600 text-black font-semibold px-10 py-4 rounded-2xl text-lg transition-all">
+          View My Projects →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <!-- Profile Image -->
+        <div class="rounded-3xl overflow-hidden shadow-2xl">
+          <img src="/profile.jpg" 
+               alt="David - Frontend Developer" 
+               class="w-full h-full object-cover">
+        </div>
+        
+        <!-- About Text -->
+        <div>
+          <h2 class="text-5xl font-semibold mb-10">About My Work</h2>
+          <p class="text-lg leading-relaxed text-zinc-300">
+            I'm a passionate Frontend Developer based in ede, Nigeria. I specialize in building clean, 
+            responsive, and delightful user interfaces using React, Tailwind CSS, TypeScript, and modern tools. 
+            My goal is to create digital experiences that users genuinely love.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="py-24 bg-zinc-900 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-semibold mb-4">Featured Projects</h2>
+      <p class="text-zinc-400 mb-12">A selection of recent work</p>
+      
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Project 1: E-commerce -->
+        <div class="project-card bg-zinc-800 rounded-3xl overflow-hidden group">
+          <div class="h-96 overflow-hidden">
+            <img src="/Jobs.jpg" 
+                 alt="Lumina E-commerce" 
+                 class="project-img w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-2">Lumina — E-commerce Platform</h3>
+            <p class="text-zinc-400">Modern fashion store with seamless shopping experience and elegant design.</p>
+          </div>
+        </div>
+
+        <!-- Project 2: Analytics Dashboard -->
+        <div class="project-card bg-zinc-800 rounded-3xl overflow-hidden group">
+          <div class="h-96 overflow-hidden">
+            <img src="/analytics.jpg" 
+                 alt="Analytics Dashboard" 
+                 class="project-img w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-2">Analytics Dashboard</h3>
+            <p class="text-zinc-400">Real-time data visualization platform with clean and intuitive interface.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16">
+        <div>
+          <h2 class="text-5xl font-semibold mb-8">Send a Message</h2>
+          <p class="text-zinc-400 mb-8">I'll get back to you within 24-48 hours.</p>
+          
+          <form class="space-y-6">
+            <div>
+              <label class="block text-sm mb-2">Name</label>
+              <input type="text" placeholder="Your full name" 
+                     class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-cyan-500">
+            </div>
+            <div>
+              <label class="block text-sm mb-2">Email</label>
+              <input type="email" placeholder="david@example.com" 
+                     class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-cyan-500">
+            </div>
+            <div>
+              <label class="block text-sm mb-2">Message</label>
+              <textarea placeholder="Tell me about your project..." rows="6"
+                        class="w-full bg-zinc-900 border border-zinc-700 rounded-3xl px-6 py-4 focus:outline-none focus:border-cyan-500"></textarea>
+            </div>
+            <button type="button"
+                    class="w-full bg-white text-black font-semibold py-4 rounded-2xl hover:bg-cyan-400 transition">
+              Send Message
+            </button>
+          </form>
+        </div>
+
+        <div>
+          <h2 class="text-5xl font-semibold mb-8">Contact Information</h2>
+          <p class="text-zinc-400 mb-10">Prefer to reach out directly?</p>
+          
+          <div class="space-y-8">
+            <div class="flex gap-4">
+              <div class="w-12 h-12 bg-zinc-800 rounded-2xl flex items-center justify-center text-2xl">✉️</div>
+              <div>
+                <p class="text-sm text-zinc-500">Email</p>
+                <p class="text-lg">davebayoinspire@gmail.com</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="w-12 h-12 bg-zinc-800 rounded-2xl flex items-center justify-center text-2xl">📍</div>
+              <div>
+                <p class="text-sm text-zinc-500">Location</p>
+                <p class="text-lg">ede, Osun State, Nigeria</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-12 border-t border-zinc-800 text-center text-zinc-500 text-sm">
+    © 2026 David. All rights reserved.
+  </footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
